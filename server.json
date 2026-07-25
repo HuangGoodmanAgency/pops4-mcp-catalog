@@ -1,0 +1,13 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.huanggoodman.pops4",
+  "description": "AI-native corporate gifting and event infrastructure for Fortune 500. Generates complete event programs with live P&L in 60 seconds. 70K products, 200+ brands, ASI #217876.",
+  "websiteUrl": "https://huanggoodman.com",
+  "version": "2.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.pops4.com/mcp"
+    }
+  ]
+}

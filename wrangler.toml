@@ -1,0 +1,22 @@
+name = "pops4-mcp-catalog"
+main = "worker.js"
+compatibility_date = "2024-09-01"
+workers_dev = true
+preview_urls = true
+
+[[kv_namespaces]]
+binding = "PRODUCTS_KV"
+id = "8c1a8908666448c381316093116bee1e"
+
+# Custom domains — advertised in the vendor offer card. Provisioned on deploy (pops4.com zone).
+[[routes]]
+pattern = "mcp.pops4.com"
+custom_domain = true
+
+[[routes]]
+pattern = "api.pops4.com"
+custom_domain = true
+
+[[routes]]
+pattern = "dashboard.pops4.com"
+custom_domain = true
