@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.huanggoodmanagency/pops4-mcp-catalog",
+  "name": "io.github.HuangGoodmanAgency/pops4-mcp-catalog",
   "title": "POPS4 Brand Programs MCP",
   "description": "Plan and price what a brand needs made for a launch or event. A person approves every quote. No key.",
   "version": "2.1.0",
